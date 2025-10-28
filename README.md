@@ -37,14 +37,13 @@ It automatically detects, displays, and sends players' new records by reading di
 <h2 id="started">🚀 Getting started</h2>
 
 **Currently, the application does:**
-- Monitor the game's leaderboards.ini and achievements.ini files.
+- Monitor the game's leaderboards.ini file.
 - Automatically detect new times/records added by the player.
 - Identify the best, second best, and last score added.
 - Convert scores from raw format (milliseconds) to readable format.
 - Dynamically manage files even when the game modifies them live.
 - Prevent crashes related to duplicates in .ini files.
 - Send detected records to a server (HTTP API) for recording.
-- Translated with DeepL.com (free version)
 
 <h3>Prerequisites</h3>
 
